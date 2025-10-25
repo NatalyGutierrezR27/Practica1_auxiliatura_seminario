@@ -1,0 +1,1 @@
+Este proyecto demuestra el uso básico de Git y GitHub para control de versiones.
